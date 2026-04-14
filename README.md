@@ -48,7 +48,7 @@ Grid Environment → Obstacle Generation → Start & Goal Setup → A* Path Plan
 Python, NumPy, Matplotlib, A* Path Planning Algorithm
 
 ---
-
+```
 ## 📁 PROJECT STRUCTURE
 
 AI-AUTONOMOUS-NAVIGATION-SYSTEM/
@@ -65,7 +65,7 @@ AI-AUTONOMOUS-NAVIGATION-SYSTEM/
 │   ├── output_1.png
 │   ├── output_2.png
 │   └── structure.png
-
+```
 ---
 
 ## ⚙️ INSTALLATION
